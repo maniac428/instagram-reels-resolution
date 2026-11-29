@@ -31,3 +31,10 @@ Also supports video posts opened from Search or Explore (`/p/`) and video dialog
 ### Use both scripts together
 
 For higher-quality video, try [Instagram Web Data Saver](https://github.com/zyl-fx/Instagram-web-data-saver) alongside this script. Choose **Best → Reload to apply** in Data Saver to prefer higher-quality streams offered by Instagram. Use this badge to check the resolution that actually plays.
+
+
+---
+
+<sub>검색어 · Search keywords<br>
+한국어: 인스타그램 화질 확인 · 릴스 해상도 표시 · 스토리 해상도 · 동영상 해상도 배지 · 템퍼몽키<br>
+English: Instagram Reels resolution · Stories video resolution · video quality checker · resolution overlay · Tampermonkey userscript</sub>
