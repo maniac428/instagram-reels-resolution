@@ -1,5 +1,7 @@
 # Instagram Reels & Stories Resolution
 
+## 동작 예시 / Preview
+
 ![스토리 해상도 배지 예시 / Story resolution badge demo](preview.png)
 
 ## 한국어
@@ -8,10 +10,14 @@
 
 검색·탐색에서 연 영상 게시물(`/p/`)과 동영상 팝업에서도 표시됩니다. 팝업에서는 그 안의 영상을 우선합니다.
 
+### 설치 및 사용
+
 1. [Tampermonkey](https://www.tampermonkey.net/)를 설치합니다.
-2. [스크립트 파일](instagram-reels-resolution.user.js)을 열고 **Raw**를 눌러 전체 코드를 복사합니다.
-3. Tampermonkey에서 **새 스크립트 만들기**를 열고 기본 코드를 지운 뒤 붙여넣습니다. 기존 버전이 있다면 그 스크립트의 코드를 교체합니다.
-4. `Ctrl + S`로 저장하고 인스타그램 탭을 새로고침합니다.
+2. 브라우저 확장 설정에서 Tampermonkey의 **사용자 스크립트 허용**을 켭니다. 항목이 없으면 [공식 안내](https://www.tampermonkey.net/faq.php#Q209)를 확인하세요.
+3. [스크립트 설치](https://raw.githubusercontent.com/maniac428/instagram-reels-resolution/main/instagram-reels-resolution.user.js)를 열고 Tampermonkey의 **설치**를 누릅니다.
+4. 인스타그램을 새로고침합니다.
+
+코드만 열리면 Tampermonkey → **새 스크립트 만들기**에 전체 코드를 붙여넣고 `Ctrl+S`로 저장하세요. 업데이트할 때는 기존 스크립트의 코드를 교체합니다.
 
 ### 함께 쓰기
 
@@ -23,10 +29,14 @@ A Tampermonkey script that displays the resolution of Instagram Reels and Storie
 
 Also supports video posts opened from Search or Explore (`/p/`) and video dialogs. While a dialog is open, the badge follows the video inside it.
 
+### Installation and usage
+
 1. Install [Tampermonkey](https://www.tampermonkey.net/).
-2. Open the [userscript](instagram-reels-resolution.user.js), click **Raw**, and copy the full code.
-3. Choose **Create a new script** in Tampermonkey and replace the default code with what you copied. If you already have the script, replace its existing code.
-4. Press `Ctrl + S` to save, then refresh the Instagram tab.
+2. Enable **Allow User Scripts** for Tampermonkey in your browser’s extension settings. If the option is missing, see the [official guide](https://www.tampermonkey.net/faq.php#Q209).
+3. Open [Install script](https://raw.githubusercontent.com/maniac428/instagram-reels-resolution/main/instagram-reels-resolution.user.js) and click **Install** in Tampermonkey.
+4. Refresh Instagram.
+
+If the link only shows code, paste the full code into Tampermonkey → **Create a new script** and press `Ctrl+S`. To update, replace the code in your existing script.
 
 ### Use both scripts together
 
